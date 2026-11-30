@@ -39,7 +39,7 @@
     "resend": "^6.39.0",
     "sanity": "^5.31.2",
     "sharp": "^0.35.5",
-    "styled-components": "^6.6.0",
+    "styled-components": "^6.7.0",
     "zod": "^4.6.7",
     "zustand": "^5.1.0"
   },
