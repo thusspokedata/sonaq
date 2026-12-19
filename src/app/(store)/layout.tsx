@@ -38,14 +38,14 @@ export default function StoreLayout({
               { href: "/nosotros", label: "Nosotros" },
               { href: "/contacto", label: "Contacto" },
             ].map((item) => (
-              <a
+              <Link
                 key={item.href}
                 href={item.href}
                 className="text-sm font-medium uppercase tracking-widest transition-colors hover:text-terracota"
                 style={{ color: "#5a4535", letterSpacing: "0.12em" }}
               >
                 {item.label}
-              </a>
+              </Link>
             ))}
           </nav>
 
